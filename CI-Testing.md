@@ -20,4 +20,4 @@ Note that Jenkins does not have push rights to the GitHub repos -- in the event 
 
 Unlike Jenkins, Travis-CI *does* respect GitHub permissions, and therefore, can push statuses.
 
-If there are problems or other considerations for CI, please hound [@bturner-r7](https://github.com/bturner-r7), [@egypt](https://github.com/egypt) or [@todb-r7](https://github.com/todb-r7).
+If there are problems or other considerations for CI, please hound [@bturner-r7](https://github.com/bturner-r7), [@egypt](https://github.com/egypt) or [@busterb](https://github.com/busterb).
