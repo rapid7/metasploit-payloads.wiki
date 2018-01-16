@@ -9,3 +9,7 @@ Once that is in place, run [debugView](https://docs.microsoft.com/en-us/sysinter
 ## Python Meterpreter
 When setting up the handler for the connection in msfconsole:
 `set PythonMeterpreterDebug True` 
+
+Launch the meterpreter in a location that you will see stdout/stderr like a cmd.exe or a bash window.
+
+The function you will use is `debug_print("STRING")`
