@@ -13,3 +13,11 @@ When setting up the handler for the connection in msfconsole:
 Launch the meterpreter in a location that you will see stdout/stderr like a cmd.exe or a bash window.
 
 The function you will use is `debug_print("STRING")`
+
+## Java Meterpreter
+Set `JavaMeterpreterDebug=True` when creating the payload.
+
+
+## Android Meterpreter
+Set `AndroidMeterpreterDebug=True` when creating the payload.
+
