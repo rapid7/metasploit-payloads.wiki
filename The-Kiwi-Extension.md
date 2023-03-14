@@ -17,7 +17,7 @@ The Kiwi extension which uses the mimikatz submodule needs to be updated periodi
     1. It’s very likely that compilation will fail with linking errors. This is most likely due to:
         1. Files that were added by the update but have not been added to the Visual Studio project (e.g. LNK2001)
         2. New libraries that the updates have added as requirements that need to be linked (e.g. LNK2019)
-            1. Go to Visual Studio and navigate to `ext_serer_kiwi` and enter the properties, then add the missing library under Configuration Properties > Linker > Input > Additional Dependencies
+            1. Go to Visual Studio and navigate to `ext_server_kiwi` and enter the properties, then add the missing library under Configuration Properties > Linker > Input > Additional Dependencies
     
     To figure out which one it is, check if the symbol that is missing is defined in mimikatz or not. If it is defined, check if the file where it’s defined is included in the Visual Studio configuration. If it is not defined, check the MSDN docs online to see if it’s defined in a Microsoft library.
     
