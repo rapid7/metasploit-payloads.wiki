@@ -10,7 +10,7 @@ The Kiwi extension which uses the mimikatz submodule needs to be updated periodi
     Pro-tip: Configure git to use a dedicated merge tool like [meld](https://meldmerge.org/)
     
 5. Once completed, push that branch up to GitHub and note it’s SHA-1 commit ID
-6. Clown down your fork of the [rapid7/metasploit-payloads](https://github.com/rapid7/metasploit-payloads) repository
+6. Clone down your fork of the [rapid7/metasploit-payloads](https://github.com/rapid7/metasploit-payloads) repository
 7. Create a new branch to make a PR from eventually and navigate into the `c/meterpreter/source/extensions/kiwi` directory
 8. Update the submodule by fetching the changes from the updated mimikatz branch and verify that the commit is now the one that was previously noted
 9. Build the new Meterpreter extension using Visual Studio
