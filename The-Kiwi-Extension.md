@@ -34,5 +34,5 @@ The Kiwi extension which uses the mimikatz submodule needs to be updated periodi
     2. Fix any issues that may come up
         1. Files that were identified and added to the Visual Studio project in step 9 should be added to: `c/meterpreter/workspace/ext_server_kiwi/CMakeLists.txt`
     3. If there were any changes necessary, return to step 9 and confirm that the Visual Studio builds are still working
-12. Make a Pull Request to rapid7/kiwi that includes the upstream changes as well as any changes that were made for Meterpreter and MinGW compatibility
+12. Make a Pull Request to [rapid7/mimikatz](https://github.com/rapid7/mimikatz) that includes the upstream changes as well as any changes that were made for Meterpreter and MinGW compatibility
 13. Make a Pull Request to [rapid7/metasploit-payloads](https://github.com/rapid7/metasploit-payloads) that updates the submodule
