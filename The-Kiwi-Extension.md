@@ -15,8 +15,8 @@ The Kiwi extension which uses the mimikatz submodule needs to be updated periodi
 8. Update the submodule by fetching the changes from the updated mimikatz branch and verify that the commit is now the one that was previously noted
 9. Build the new Meterpreter extension using Visual Studio
     1. It’s very likely that compilation will fail with linking errors. This is most likely due to:
-        1. Files that were added by the update but have not been added to the Visual Studio project (e.g. LNK2001)
-        2. New libraries that the updates have added as requirements that need to be linked (e.g. LNK2019)
+        1. [LNK2001][LNK2001]: Files that were added by the update but have not been added to the Visual Studio project
+        2. [LNK2019][LNK2019]: New libraries that the updates have added as requirements that need to be linked
             1. Go to Visual Studio and navigate to `ext_server_kiwi` and enter the properties, then add the missing library under `Configuration Properties > Linker > Input > Additional Dependencies`
     
     To figure out which one it is, check if the symbol that is missing is defined in mimikatz or not. If it is defined, check if the file where it’s defined is included in the Visual Studio configuration. If it is not defined, check the MSDN docs online to see if it’s defined in a Microsoft library.
@@ -36,3 +36,6 @@ The Kiwi extension which uses the mimikatz submodule needs to be updated periodi
     3. If there were any changes necessary, return to step 9 and confirm that the Visual Studio builds are still working
 12. Make a Pull Request to [rapid7/mimikatz](https://github.com/rapid7/mimikatz) that includes the upstream changes as well as any changes that were made for Meterpreter and MinGW compatibility
 13. Make a Pull Request to [rapid7/metasploit-payloads](https://github.com/rapid7/metasploit-payloads) that updates the submodule
+
+[LNK2001]: https://learn.microsoft.com/en-us/cpp/error-messages/tool-errors/linker-tools-error-lnk2001?view=msvc-170
+[LNK2019]: https://learn.microsoft.com/en-us/cpp/error-messages/tool-errors/linker-tools-error-lnk2019?view=msvc-170
